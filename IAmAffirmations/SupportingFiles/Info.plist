@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  ┌─────────────────────────────────────────────────────────────────┐
+  │  In Xcode 16+, Info.plist is merged with project settings.      │
+  │  Add these keys under Target → Info → Custom iOS Target Props.  │
+  └─────────────────────────────────────────────────────────────────┘
+-->
+<plist version="1.0">
+<dict>
+    <!-- ── Microphone Access ──────────────────────────────────────── -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>IAmAffirmations uses your microphone to verify that you speak your daily affirmation aloud, completing the Mindful Gate ritual.</string>
+
+    <!-- ── Speech Recognition Access ────────────────────────────────── -->
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>IAmAffirmations uses speech recognition to confirm you've read your affirmation. No audio is stored or sent off-device.</string>
+
+    <!-- ── App Bundle / Display Name ──────────────────────────────── -->
+    <key>CFBundleDisplayName</key>
+    <string>I Am</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+    <key>CFBundleName</key>
+    <string>$(PRODUCT_NAME)</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <!-- ── Background Modes (DeviceActivity needs this) ───────────── -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>processing</string>
+    </array>
+
+    <!-- ── Scene Manifest ─────────────────────────────────────────── -->
+    <key>UIApplicationSceneManifest</key>
+    <dict>
+        <key>UIApplicationSupportsMultipleScenes</key>
+        <false/>
+        <key>UISceneConfigurations</key>
+        <dict/>
+    </dict>
+
+    <!-- ── Orientation ────────────────────────────────────────────── -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+</dict>
+</plist>
